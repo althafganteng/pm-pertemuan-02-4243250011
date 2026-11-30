@@ -14,15 +14,6 @@
 ## Deskripsi Proyek
 Program kasir berbasis terminal menggunakan bahasa pemrograman Dart untuk toko oleh-oleh di Medan. Program dapat menampilkan katalog produk, menerima pesanan, memvalidasi input, menghitung total belanja, memberikan diskon, dan mencetak struk.
 
-## Identitas
-
-- **Nama:** Jatmiko Althaf Aziz
-- **NIM:** 4243250011
-- **Program Studi:** Ilmu Komputer
-- **Universitas:** Universitas Negeri Medan
-- **Mata Kuliah:** Pemrograman Mobile
-- **Tugas:** Tugas Rutin 2
-
 ## Fitur Aplikasi
 
 1. Menampilkan katalog minimal lima produk.
